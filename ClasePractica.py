@@ -1,2 +1,2 @@
-
-print("un comentario inicial 1+4=9")
+print("Hola, bienvenido a mi repositorio")
+print("Este es un repositorio de prueba para practicar con GitHub")
