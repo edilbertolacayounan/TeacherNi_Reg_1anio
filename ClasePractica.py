@@ -1,1 +1,2 @@
-print('Esto es de una clase practica de Control de Versiones')
+
+print("un comentario inicial 1+4=9")
