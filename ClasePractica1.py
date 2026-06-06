@@ -1,9 +1,4 @@
 
-print("Hola Mundo")
-print("Hola Yader")
-print("Como Estas")
-
-print("Jose Carlos Solano Duarte")
+print("un comentario inicial 1+4=9")
 
 
-print ("Elying Ariel Salgado Rojas")
